@@ -1,0 +1,8 @@
+# 資料集與大型執行檔（依專案規範排除）
+creditcard.csv
+agy.exe
+install.ps1
+
+# Python 快取
+__pycache__/
+*.py[cod]
